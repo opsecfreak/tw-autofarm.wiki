@@ -1,0 +1,62 @@
+# Troubleshooting and FAQ
+
+## Something's wrong
+
+| Problem | Fix |
+|---|---|
+| No **AutoFarm** button | 1. Tampermonkey icon: is **TW AutoFarm** listed and switched on? 2. Chrome, Edge or Brave: is **Allow User Scripts** on (see [[Installation]])? 3. Reload the game page. |
+| "Another game tab is running AutoFarm: this tab waits" | Close the other game tab. This tab takes over within a minute. |
+| The panel is off the screen | Zoom the browser out (Ctrl and −) until you see it, drag its title bar back, then zoom in again (Ctrl and 0). |
+| It stopped doing anything | Read the top line of the **Status** tab and the end of the **Log**. Most often it's out of energy and asleep, or waiting for your own tasks to finish. |
+| It isn't banking | The log says why. The common reasons are in the table below. |
+| "invalid session" in the log | You were logged out, or logged in somewhere else. Log in again in this tab. |
+| A quest step says "Do this one yourself" | That step needs you (a fort battle, for example). The rest of the quest is still worked on. |
+| Anything else | Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and **Copy diagnostics** (Log tab). |
+
+### Why it isn't banking
+
+| Log message | Means |
+|---|---|
+| "…but banking is switched off" | Switch **Bank at home** back on at the top of Settings. |
+| "…not depositing: 'deposit when cash is at least' is $…" | Your cash is under that amount. |
+| "Carrying $… but home is … away, over the … min limit" | Raise "…up to this walk (min)" in Settings → Money. |
+| "Could not deposit: …" | The game refused (no bank in the town, for example). The game's reason follows. |
+
+## FAQ
+
+**Is it free?**
+Yes. No payments, no accounts, no ads.
+
+**Does it need my password?**
+No. It runs inside the game tab you're already logged in to and never reads your password or cookies. See
+[[Safety and Open Source]].
+
+**Can I get banned?**
+The West's rules may not allow automation, and no script can promise your account is safe. Weigh that yourself
+before you use it.
+
+**Will it mess up what I'm doing by hand?**
+No. While tasks you queued yourself are in the queue, it adds and cancels nothing. **Stop** never cancels anything
+either.
+
+**Does it keep running with the panel closed?**
+Yes. Closing the panel only hides it. The button shows `AutoFarm ●` while it runs.
+
+**Does it run with the browser closed?**
+No. It runs inside the game page, so the tab has to stay open. It keeps working in a background tab or a minimised
+window, though the browser may slow it down a little there.
+
+**Does it work on several characters?**
+Yes. Settings are kept per character and world. Use one game tab per browser profile at a time.
+
+**Will it spend my nuggets or bonds?**
+Never. It never uses or spends nuggets, bonds, premium items or automation bonuses.
+
+**How do I just try it?**
+Turn on **Dry run** (Settings → Long runs and safety). It plans and logs everything but queues nothing.
+
+**Where do my settings go when it updates?**
+They stay. Updates replace the script only, not what's stored in your browser.
+
+**How do I report a bug?**
+Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and **Copy diagnostics**.

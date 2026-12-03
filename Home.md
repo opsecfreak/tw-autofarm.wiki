@@ -1,0 +1,47 @@
+# TW AutoFarm wiki
+
+**TW AutoFarm** is a free, open-source [Tampermonkey](https://www.tampermonkey.net/) userscript for the browser game
+[The West](https://www.the-west.net/). It adds an **AutoFarm** panel to your game page and plays your character
+while you're away: quests, levelling, money, banking, sleep, clothes and duels.
+
+![The AutoFarm button and panel in the game page](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/overview.png)
+
+## Start here
+
+| Page | What's in it |
+|---|---|
+| **[[Installation]]** | Install Tampermonkey and the script in about 2 minutes, then check it runs |
+| **[[Getting Started]]** | Open the panel, press Start, and pick what you want: quests, XP, money or duels |
+| **[[Features]]** | Everything it does, tab by tab, with screenshots |
+| **[[Safety and Open Source]]** | What the code does and never does, and how to check it yourself |
+| **[[Troubleshooting and FAQ]]** | No button, not banking, two tabs, and other questions |
+
+## Highlights
+
+- **Does your quests.** It reads your quest log, farms the items each quest needs at the best job, buys the ones no
+  job gives, turns quests in and accepts the follow-ups.
+- **Levels you up.** When no quest needs anything, it grinds the jobs with the most XP per energy point.
+- **Looks after itself.** It sleeps in your town's best hotel room when energy or HP runs out, wakes when rested,
+  uses energy and health items, and reloads the page if the game hangs.
+- **Protects your cash.** It banks in your home town before carrying much around, so a lost duel costs little.
+- **Wears the right clothes.** It puts on the best set for each job, the duel set for duels and the fastest horse
+  for walks, using the game's own item calculator.
+- **Duels when the odds are good.** You pick the risk level; it learns the real win chance from your own results.
+- **Shows its work.** It writes a log line for everything it does, keeps a report since you left (levels, XP, money,
+  quests, items) and has an Advisor tab that says what your energy is best spent on.
+- **Never touches your own tasks.** Anything you queued yourself is left alone, and **Stop** never cancels anything.
+
+## Free, open, readable
+
+- The whole script is one readable JavaScript file:
+  [`tw-autofarm.user.js`](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js). There's no
+  minified or hidden code.
+- It contacts only the game server you're already logged in to, through the game's own request function. There are
+  no trackers, no analytics and no outside servers.
+- It needs no special Tampermonkey permissions (`@grant none`).
+- Every change is in the public [commit history](https://github.com/opsecfreak/tw-autofarm/commits/main).
+
+See **[[Safety and Open Source]]** for the details and how to check them yourself in a few minutes.
+
+> **Your account, your call.** The West's rules may not allow automation. "Safe" on this wiki means the code is open
+> and does nothing behind your back. It doesn't mean the game allows it. You use it at your own risk.
