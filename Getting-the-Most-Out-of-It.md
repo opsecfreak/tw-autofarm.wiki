@@ -1,7 +1,8 @@
 # Getting the most out of it
 
-Tips for faster levels, more money and fewer stalls. All of them use settings that are already in the panel; see
-[[Settings Reference]] for every option.
+Tips for faster levels, more money and fewer stalls. All of them use settings that are already in the panel. For
+ready-made setups see [[Best Settings]]; for "it does X, I want Y" see [[Tweaking Settings]]; for every option,
+[[Settings Reference]].
 
 ## Before you leave it running
 
@@ -37,7 +38,7 @@ Tips for faster levels, more money and fewer stalls. All of them use settings th
   more than the store.
 - **Market deals** buys market offers priced under what the store pays and sells them there at once. Small, safe
   profits.
-- **Craft for profit** (Items tab, off by default) crafts products worth more than their ingredients.
+- **Craft for profit** (Advisor tab, off by default) crafts products worth more than their ingredients.
 - **Bank often.** The defaults bank at home from $100, so a lost duel never costs much.
 
 ## Get quests done
@@ -58,7 +59,7 @@ Tips for faster levels, more money and fewer stalls. All of them use settings th
   bolder.
 - **Hunt** duels every player close by with at least your win chance (70% by default), checked every 3 minutes.
 - **Bank first, always.** Player duels only start with $100 or less on you and HP 80% or more.
-- **Duel style:** let it detect melee or shooter from your skills, or set it on the Duels tab. It wears the best duel
+- **Duel style:** let it detect melee or shooter from your skills, or set it on the Skills tab. It wears the best duel
   set for that style.
 - **Duel buffs:** "close" uses one only when it turns a close duel into a good one (at most one every 3 hours).
 
@@ -81,8 +82,8 @@ Tips for faster levels, more money and fewer stalls. All of them use settings th
 
 - **Leave "Reload the page if nothing happens" on** (20 min). It recovers from a frozen page or a lost connection.
 - **Keep your computer awake.** It runs in the game tab, so a sleeping computer stops it.
-- **Read the Report when you're back.** It covers levels, XP, money, quests, items and duels since you left, and
-  **Copy report** puts it on your clipboard.
+- **Read the Report when you're back.** It covers levels, XP, money, quests, items and duels since you left.
+  **Copy report** and the [[HTML Reports]] viewer turn it into a page with charts you can save.
 
 ## When something's off
 

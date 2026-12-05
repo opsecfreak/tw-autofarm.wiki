@@ -9,7 +9,7 @@ Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues/new) with:
 
 1. **What you expected and what happened**, in a sentence or two.
 2. **Copy log** (Log tab): the lines around when it happened.
-3. **Copy diagnostics** (Log tab): your settings, queue and what the script could read from the game. Read it before
+3. **Diagnostics:** press **Diagnostics** on the Status tab, then **Copy diagnostics**. It holds your settings, queue and what the script could read from the game. Read it before
    posting and remove anything you'd rather keep private ([[Privacy and Your Data]]).
 4. **The version** (top of the panel, e.g. `TW AutoFarm 1.9.6`) and your browser.
 

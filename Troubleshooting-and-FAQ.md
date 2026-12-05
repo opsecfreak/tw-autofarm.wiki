@@ -11,7 +11,7 @@
 | It isn't banking | The log says why. The common reasons are in the table below. |
 | "invalid session" in the log | You were logged out, or logged in somewhere else. Log in again in this tab. |
 | A quest step says "Do this one yourself" | That step needs you (a fort battle, for example). The rest of the quest is still worked on. |
-| Anything else | Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and **Copy diagnostics** (Log tab). |
+| Anything else | Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and diagnostics (Status tab → **Diagnostics**, then **Copy diagnostics**). |
 
 ### Why it isn't banking
 
@@ -84,4 +84,4 @@ Yes, about once a day. You can switch updates off and update by hand: see
 See [[Getting the Most Out of It]] and [[Settings Reference]].
 
 **How do I report a bug?**
-Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and **Copy diagnostics**.
+Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and diagnostics (Status tab → **Diagnostics**, then **Copy diagnostics**).

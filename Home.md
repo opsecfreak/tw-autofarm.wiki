@@ -14,7 +14,11 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 | **[[Getting Started]]** | Open the panel, press Start, and pick what you want: quests, XP, money or duels |
 | **[[Features]]** | Everything it does, tab by tab, with screenshots |
 | **[[Getting the Most Out of It]]** | Tips for faster levels, more money, finished quests and long unattended runs |
+| **[[Best Settings]]** | Ready-made setups: overnight, fastest levelling, money, quests, duels, crafting |
+| **[[Tweaking Settings]]** | "It does X, I want Y": which setting to change, and how to check it helped |
 | **[[Settings Reference]]** | Every setting, its default and what it does |
+| **[[Using the Log and Report]]** | Read the log, understand common lines, and use the report to measure progress |
+| **[[HTML Reports]]** | Turn a copied report or log into a page with charts, and save it as HTML |
 | **[[How It Works]]** | What happens on every check, how it picks jobs, and the rules it never breaks |
 | **[[Safety and Open Source]]** | What the code does and never does, how to check it yourself, and how to control updates |
 | **[[Privacy and Your Data]]** | What's stored (only in your browser), what's sent (only to the game), how to delete it |

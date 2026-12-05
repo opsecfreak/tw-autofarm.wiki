@@ -149,7 +149,7 @@ Pick how much risk you accept:
   point. It also shows what really happened: XP an hour, XP per energy point per job, and duel results.
 - **Report:** everything since you left: levels, XP, money earned and banked, quests, jobs, items found, crafted and
   sold, sleep and skill points. **Copy report** puts it on your clipboard.
-- **Log:** every action with its time. **Copy log** and **Copy diagnostics** are what to send when asking for help.
+- **Log:** every action with its time. **Copy log**, and **Copy diagnostics** after pressing **Diagnostics** on the Status tab, are what to send when asking for help.
 
 ![Report tab](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/report.png)
 

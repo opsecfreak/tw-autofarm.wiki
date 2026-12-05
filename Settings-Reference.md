@@ -151,7 +151,8 @@ Purchases are made in your home town only (offers in towns within 30 min of home
 |---|---|
 | **Farm** | What to farm (Quests / XP / Money, with a time limit), run length, longest walk to a job, turn-ins while farming, duel-safety banking ($1,000), build up the town, use items, sleep. |
 | **Level up** | Level up mode, food, drinks and buffs, and energy items before sleeping. |
-| **Duels** | Risk level, Hunt win chance and walk, duel buffs, duel style (melee / shooter), duel set. |
-| **Skills** | Your build (balanced, duel, XP jobs, construction) and the shaman plan. |
+| **Duels** | Risk level, Hunt win chance and walk, player duels a day, duel buffs. |
+| **Skills** | Your build (balanced, duel, XP jobs, construction), duel style (melee / shooter) and the shaman plan. |
 | **Items** | Crafting, keep in stock, selling, clothes, and items from a helper character. |
+| **Advisor** | Craft for profit. |
 | **Status** | Going away (1–12 h), far-trip spots, the shopping list. |

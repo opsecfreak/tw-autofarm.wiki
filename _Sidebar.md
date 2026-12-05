@@ -7,8 +7,14 @@
 - [[Getting Started]]
 - [[Features]]
 - [[Getting the Most Out of It]]
+- [[Best Settings]]
+- [[Tweaking Settings]]
 - [[Settings Reference]]
 - [[How It Works]]
+
+**Track it**
+- [[Using the Log and Report]]
+- [[HTML Reports]]
 
 **Trust it**
 - [[Safety and Open Source]]
@@ -24,4 +30,5 @@
 - [Install the script](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js)
 - [Source code](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js)
 - [What changed](https://github.com/opsecfreak/tw-autofarm/commits/main)
+- [Report viewer (HTML reports)](https://github.com/opsecfreak/tw-autofarm/blob/main/docs/report.html)
 - [Report a problem](https://github.com/opsecfreak/tw-autofarm/issues)
