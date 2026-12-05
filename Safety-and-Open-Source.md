@@ -66,15 +66,59 @@ node test/harness.test.js
 **What Tampermonkey shows you:** on the install page, and in the Dashboard under the script's **Settings** tab, you
 see the pages it runs on and its permissions (none).
 
+## Updates: the one thing you trust
+
+Automatic updates are convenient, but they mean a future version runs without you reading it first. That is true of
+every userscript and browser extension. Here's how to stay in control:
+
+- **Every update is public before it reaches you.** Tampermonkey only installs what is on the `main` branch of this
+  repository, and every change there is a [commit](https://github.com/opsecfreak/tw-autofarm/commits/main) anyone
+  can read.
+- **Get told about changes:** press **Watch** on the [repository](https://github.com/opsecfreak/tw-autofarm) (top
+  right) to get a GitHub notification for each new version.
+- **Re-run the 2-minute check** above on any new version.
+
+### Staying on a version and reviewing updates
+
+1. Tampermonkey Dashboard → **TW AutoFarm** → **Settings** tab.
+2. Untick **Check for updates**. Your installed version now stays as it is.
+3. When you want a newer one: read its commits on GitHub, run the check above, then reinstall from the
+   [install link](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js). Your settings
+   are kept.
+
+To pin an exact older version, open it from the commit history (**Browse files** on a commit → `tw-autofarm.user.js`
+→ **Raw**) and install that file, with updates switched off.
+
+## Why it runs inside the game page
+
+Tampermonkey normally keeps userscripts in a separate space from the page. TW AutoFarm instead adds its code to the
+game page once, at load (the first lines of the file). It does this so it can use the game's own objects
+(`Character`, `TaskQueue`, `Ajax`…) exactly the way the game's buttons do. Many well-known The West userscripts work
+the same way.
+
+What this means for you:
+- It has the same reach as the game page itself: the game's data and requests, on the game site only.
+- It has **no** Tampermonkey extras (`@grant none`): no requests to other sites, no access to other tabs, no
+  downloads, no clipboard reading.
+
 ## What it never does in the game
 
-- **Your own tasks:** while you have tasks of your own in the queue, it adds and cancels nothing until they're done.
+- **Your own tasks:** while you have tasks of your own in the queue, it adds nothing to the queue and cancels
+  nothing until they're done.
+- **Only one tab:** a second game tab waits instead of running a second copy.
+- **Tested:** every release runs the full test suite against a fake copy of the game before it's published.
 - **Stop:** pressing Stop never cancels anything already queued.
 - **Paid items:** it never uses or spends nuggets, bonds, premium/VIP items, automation bonuses, tickets, reset
   items or character bonuses.
 - **Spending:** shop and market purchases stay within the daily limits you set (Settings → Money).
 - **Your own people:** it never duels your own town or alliance.
 - **Your own sleep:** a sleep you queued yourself is only ended at the wake levels you set, and you can turn that off.
+
+## More
+
+- [[Privacy and Your Data]]: what's stored, where, and how to delete it.
+- [[How It Works]]: what happens on every check, and the rules it never breaks.
+- [[Contributing]]: the rules every code change must keep.
 
 ## Reporting a problem or a security concern
 

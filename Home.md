@@ -13,8 +13,14 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 | **[[Installation]]** | Install Tampermonkey and the script in about 2 minutes, then check it runs |
 | **[[Getting Started]]** | Open the panel, press Start, and pick what you want: quests, XP, money or duels |
 | **[[Features]]** | Everything it does, tab by tab, with screenshots |
-| **[[Safety and Open Source]]** | What the code does and never does, and how to check it yourself |
+| **[[Getting the Most Out of It]]** | Tips for faster levels, more money, finished quests and long unattended runs |
+| **[[Settings Reference]]** | Every setting, its default and what it does |
+| **[[How It Works]]** | What happens on every check, how it picks jobs, and the rules it never breaks |
+| **[[Safety and Open Source]]** | What the code does and never does, how to check it yourself, and how to control updates |
+| **[[Privacy and Your Data]]** | What's stored (only in your browser), what's sent (only to the game), how to delete it |
 | **[[Troubleshooting and FAQ]]** | No button, not banking, two tabs, and other questions |
+| **[[Contributing]]** | Report bugs, suggest features, improve the wiki or the code |
+| **[[Version History]]** | What changed in each version, and how updates reach you |
 
 ## Highlights
 

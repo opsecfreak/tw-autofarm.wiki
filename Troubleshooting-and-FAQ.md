@@ -58,5 +58,30 @@ Turn on **Dry run** (Settings → Long runs and safety). It plans and logs every
 **Where do my settings go when it updates?**
 They stay. Updates replace the script only, not what's stored in your browser.
 
+**It's walking a lot. Can I make it walk less?**
+Lower "XP grind: longest walk to a job" (Settings → Queue, travel and XP backup), and raise "switch job only if better
+by". Quest walks follow your quests; "Finish the area first" keeps them grouped.
+
+**It sleeps too long.**
+Lower the wake levels (Settings → Sleep and health), and keep **Use helpful items** on so energy items keep it going.
+
+**It didn't duel anyone.**
+Player duels need **Player duels** switched on, a risk level on the Duels tab, $100 or less on you and HP 80%+. The
+**Check opponents now** button shows who's in range and your chance against each.
+
+**A quest is stuck.**
+Look the quest up on the **Quests** tab: it shows what each step still needs and the plan for it. Steps marked "Do this
+one yourself" need you.
+
+**Can I change the order of my quests?**
+Yes: Settings → Quests → Order → **My order**, then move quests up and down with the arrows on the Quests tab.
+
+**Does it update by itself? Can I stop that?**
+Yes, about once a day. You can switch updates off and update by hand: see
+[Safety and Open Source](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
+
+**More tips?**
+See [[Getting the Most Out of It]] and [[Settings Reference]].
+
 **How do I report a bug?**
 Open an [issue](https://github.com/opsecfreak/tw-autofarm/issues) with **Copy log** and **Copy diagnostics**.

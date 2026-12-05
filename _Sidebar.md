@@ -1,11 +1,23 @@
 **TW AutoFarm**
 
 - [[Home]]
+
+**Use it**
 - [[Installation]]
 - [[Getting Started]]
 - [[Features]]
+- [[Getting the Most Out of It]]
+- [[Settings Reference]]
+- [[How It Works]]
+
+**Trust it**
 - [[Safety and Open Source]]
+- [[Privacy and Your Data]]
+
+**Help and more**
 - [[Troubleshooting and FAQ]]
+- [[Contributing]]
+- [[Version History]]
 
 ---
 
