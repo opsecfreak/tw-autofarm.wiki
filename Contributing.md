@@ -115,5 +115,6 @@ These are what make the script safe to leave running. A pull request that breaks
 
 ## License
 
-The repository doesn't have a license file yet. Until it does, please open an issue before reusing the code in
-another project.
+TW AutoFarm is released under the [MIT License](https://github.com/opsecfreak/tw-autofarm/blob/main/LICENSE). You may
+use, change and share it, including in your own projects, as long as you keep the copyright and license notice. Code
+you contribute is released under the same license.

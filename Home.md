@@ -39,6 +39,8 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 
 ## Free, open, readable
 
+- **Open source under the [MIT License](https://github.com/opsecfreak/tw-autofarm/blob/main/LICENSE):** use it,
+  change it and share it.
 - The whole script is one readable JavaScript file:
   [`tw-autofarm.user.js`](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js). There's no
   minified or hidden code.

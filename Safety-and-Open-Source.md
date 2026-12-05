@@ -12,6 +12,8 @@ can and can't touch, and shows how to check every point yourself, in a few minut
 
 ## What the script is
 
+- **Open source:** released under the [MIT License](https://github.com/opsecfreak/tw-autofarm/blob/main/LICENSE).
+  Anyone may read, change and share it.
 - **One readable file:** [`tw-autofarm.user.js`](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js),
   plain JavaScript with comments. Nothing is minified, packed or downloaded later.
 - **Public history:** every version is a public [commit](https://github.com/opsecfreak/tw-autofarm/commits/main), so
