@@ -5,7 +5,7 @@ can and can't touch, and shows how to check every point yourself, in a few minut
 
 ## Two kinds of "safe"
 
-| | |
+| Kind | What you can rely on |
 |---|---|
 | **Your computer and your data** | Covered on this page. The code is public and readable, talks only to the game server you're logged in to, and doesn't read your password or cookies. You can check all of this yourself. |
 | **Your game account** | Not something any script can promise. The West's rules may not allow automation, and InnoGames decides what happens to accounts. You use it at your own risk. |
