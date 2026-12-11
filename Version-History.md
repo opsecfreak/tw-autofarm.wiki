@@ -1,6 +1,6 @@
 # Version history
 
-The installed script shows its version at the top of the panel (`TW AutoFarm 1.9.6`). Every release is a public
+The installed script shows its version at the top of the panel (`TW AutoFarm 2.1.5`). Every release is a public
 commit: see [all changes](https://github.com/opsecfreak/tw-autofarm/commits/main), or open a commit to see its
 exact lines.
 
@@ -14,7 +14,43 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
-## 1.9.2 to 1.9.6 (current: 1.9.6)
+## 2.0 to 2.1.5 (current: 2.1.5)
+
+**Quests**
+- **Quests that can't be finished wait:** an open step with no way right now (an item no job drops and no shop or
+  market sells within your limit, a job without enough labor points, a fort battle, a place nobody knows) makes the
+  quest count much less, so the energy goes to quests that can be finished. The Quests tab says why.
+- **Same-series quests:** an item no job, recipe or market gives comes from the open quest of the same series, which
+  goes first.
+- **Repeatable quests off** by default (Settings → Quests); finished ones are still turned in.
+- **Places** ("Go to Waupee's Indian village"): learned when the step ticks, or picked once on the Status tab, then
+  walked to after the work nearby.
+- **Far quests:** long walks followed to the end; a dropped walk goes via the job next to the place; quest fights
+  ("Defeat X") from the saloon's duel list.
+- **Crafting when quests wait:** materials for recipes that still raise your profession skill, before the XP grind.
+- **Job items** keep quests open and are used when the job comes up.
+
+**Duels**
+- Duels run as their own session: queue empty, duel set on (checked piece by piece), duels, normal clothes back on.
+- Duel-set safety: quest clothes stay on whichever item id the game reports; no fight without a weapon in hand.
+- Duels use at most a third of the day's energy (Duels tab).
+
+**Money, skills, settings**
+- Quest items no job gives: at most $1,000 each and $2,500 a day by default (changed once by this update); an item
+  waiting for pickup in another town isn't bought again.
+- "Jobs & quests first" build; a one-time skill redistribution at the shaman (dollars only, a limit you set); the
+  shaman never lowers skills your most-worked jobs need.
+- **Level profiles:** under 40 and 40+ ([[Installation]], Step 3).
+- **Command box** on the Status tab (`help` lists the commands).
+
+**Fixes**
+- Jobs the game drops right after queueing aren't counted as runs (quests no longer look "stuck").
+- It wakes when the energy fills the queue, not for one job.
+- Timed steps like "(1 hour 4 minutes 45 seconds / 3 hours)" add up right.
+- The same "No job drops X" lines no longer repeat after every page reload.
+- Clothes go on before a job starts (the game reads them at the start).
+
+## 1.9.2 to 1.9.6
 
 - **Advisor tab:** what's worth your energy right now (XP grind, quest work, duels, construction), compared per
   energy point, with what really happened: XP an hour, XP per energy point per job, duel results.

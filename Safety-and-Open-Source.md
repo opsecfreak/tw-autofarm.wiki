@@ -35,8 +35,7 @@ can and can't touch, and shows how to check every point yourself, in a few minut
 | Where do updates come from? | Only the `main` branch of this public repository (`@updateURL`). You can switch updates off in Tampermonkey. | The `@updateURL` / `@downloadURL` lines |
 | Does it load code from elsewhere? | No. It adds its own code to the game page once, so it can use the game's objects, and loads nothing else. | The first 15 lines after the header |
 
-The only `eval` in the file is in **Copy diagnostics**. It checks whether a fixed list of game objects (`Character`,
-`TaskQueue`, `Bag`…) exists, and runs nothing from outside.
+There is no `eval` and no `new Function` in the file: it runs only its own code.
 
 ## Check it yourself in 2 minutes
 

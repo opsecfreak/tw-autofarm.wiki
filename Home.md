@@ -10,7 +10,7 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 
 | Page | What's in it |
 |---|---|
-| **[[Installation]]** | Install Tampermonkey and the script in about 2 minutes, then check it runs |
+| **[[Installation]]** | Three steps: Tampermonkey, the script, Start. How it sits next to TW-Calc and The West Essentials |
 | **[[Getting Started]]** | Open the panel, press Start, and pick what you want: quests, XP, money or duels |
 | **[[Features]]** | Everything it does, tab by tab, with screenshots |
 | **[[Getting the Most Out of It]]** | Tips for faster levels, more money, finished quests and long unattended runs |
@@ -39,6 +39,10 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 - **Duels when the odds are good.** You pick the risk level; it learns the real win chance from your own results.
 - **Shows its work.** It writes a log line for everything it does, keeps a report since you left (levels, XP, money,
   quests, items) and has an Advisor tab that says what your energy is best spent on.
+- **Fits your level.** Under level 40 it puts levels first; from 40 on it also crafts when quests wait and duels
+  players at *balanced*. It picks the profile by itself, and you can change it in Settings.
+- **Knows which quests can be finished.** Quests stuck on an item nobody sells, a fort battle or an unknown place
+  wait, and the energy goes to quests that can be finished.
 - **Never touches your own tasks.** Anything you queued yourself is left alone, and **Stop** never cancels anything.
 
 ## Free, open, readable

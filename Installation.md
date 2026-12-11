@@ -1,73 +1,80 @@
 # Installation
 
-This takes about 2 minutes. You need a desktop browser (Chrome, Edge, Brave, Opera, Firefox or Safari) and a The
-West account.
+Three steps, about two minutes. You need a desktop browser and a The West account.
+
+## Userscripts in The West
+
+Players have extended The West with **userscripts** for years. These are small scripts that a browser extension runs
+inside the game page. The community group [The-West-Scripts](https://github.com/The-West-Scripts) ("The West
+UserScript Developers Community") hosts well-known ones:
+
+| Script | What it does |
+|---|---|
+| [TW-Calc](https://github.com/The-West-Scripts/TW-Calc-Script) | Calculators, best-clothes finder, crafting and more ([tw-calc.net](https://tw-calc.net/about-script)) |
+| [The West Essentials](https://github.com/The-West-Scripts/The-West-Essentials) | A large bundle of interface, market, quest and battle tweaks |
+| [Magic Bundle](https://github.com/The-West-Scripts/Magic-Bundle) | Notifications, an XP bar, job-window and market helpers |
+| [Equipment Manager](https://github.com/The-West-Scripts/Equipment-Manager), [The West Sweets](https://github.com/The-West-Scripts/The-West-Sweets) and more | See [all their scripts](https://github.com/orgs/The-West-Scripts/repositories) |
+
+TW AutoFarm installs **the same way** (Tampermonkey and one `.user.js` file) and runs next to them in the same game
+tab. It has been used alongside The West Essentials, The West Sweets, Magic Bundle and Equipment Manager.
+
+> **One difference to know about.** Those scripts help you play. AutoFarm plays for you. The West's rules may not
+> allow automation, and AutoFarm is not approved by InnoGames. You use it at your own risk. See
+> [[Safety and Open Source]].
 
 ## Step 1: install Tampermonkey
 
-Tampermonkey is a free browser extension that runs userscripts. Install it from your browser's own store:
-
-| Browser | Where |
+| Browser | Get it from |
 |---|---|
-| Chrome / Brave / Opera | [Chrome Web Store: Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) |
-| Firefox | [Firefox Add-ons: Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/) |
-| Microsoft Edge | [Edge Add-ons: Tampermonkey](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd) |
-| Safari | [Tampermonkey for Safari](https://www.tampermonkey.net/?browser=safari) |
+| Chrome / Brave / Opera | [Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) |
+| Firefox | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/tampermonkey/) |
+| Microsoft Edge | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd) |
+| Safari | [tampermonkey.net](https://www.tampermonkey.net/?browser=safari) |
 
-### Chrome, Edge and Brave: allow user scripts
-
-Newer versions of these browsers block userscripts until you allow them. Without this step, the script installs but
-never runs.
-
-1. Right-click the Tampermonkey icon and pick **Manage extension**, or open `chrome://extensions`.
-2. Switch on **Allow User Scripts**.
-
-   On older versions the switch is **Developer mode**, at the top right of the extensions page.
+**Chrome, Edge and Brave only:** right-click the Tampermonkey icon → **Manage extension** → switch on **Allow User
+Scripts**. On older versions it's **Developer mode**, at the top right of `chrome://extensions`. Without this the
+script installs but never runs.
 
 ## Step 2: install the script
 
-### One click (easiest)
+**[➜ Install TW AutoFarm](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js)**
 
-1. Open **[Install TW AutoFarm](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js)**.
-2. Tampermonkey opens an install page. It shows the script's name, version and where it runs
-   (`*.the-west.*/game.php`). Press **Install**.
+Tampermonkey shows an install page with the name, the version and where it runs (`*.the-west.*/game.php`). Press
+**Install**.
 
-### By hand (if the link only shows text)
+<details><summary>The link only shows text?</summary>
 
-1. Open [`tw-autofarm.user.js`](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js), press
-   **Raw**, then select all (Ctrl+A) and copy (Ctrl+C).
-2. Click the Tampermonkey icon and pick **Create a new script…**.
-3. Delete everything in the editor, paste (Ctrl+V) and save (Ctrl+S).
+1. Select all (Ctrl+A) and copy (Ctrl+C) on that page.
+2. Tampermonkey icon → **Create a new script…** → delete everything → paste (Ctrl+V) → save (Ctrl+S).
 
-> **Tip:** before you press Install, you can read the code on the install page, or on GitHub. See
-> [[Safety and Open Source]] for what to look for.
+</details>
 
-## Step 3: check it's on
+## Step 3: start it
 
-1. Log in to The West and enter your world.
-2. Click the Tampermonkey icon. **TW AutoFarm** should be listed with its switch on.
-3. A small brown **AutoFarm** button appears near the top left of the game. Click it to open the panel.
+1. Open The West and enter your world, in **one tab only** (two tabs would fight over your task queue).
+2. Click the brown **AutoFarm** button at the top left of the game, then press **Start**.
+
+That's it. On first start it picks a **profile** by your level: *under level 40* (levels first, NPC duels only) or
+*level 40 and up* (crafting when quests wait, player duels at *balanced*). On *auto* it moves to the 40+ profile
+once you reach level 40. Change it any time in **Settings → Profile**.
 
 Next: **[[Getting Started]]**.
 
 ## Updates
 
-Tampermonkey checks this repository for a new version about once a day and installs it. Your settings, log and
+Tampermonkey checks this repository about once a day and installs a new version by itself. Your settings, log and
 report are kept.
 
 | To | Do |
 |---|---|
-| Check for an update now | Tampermonkey icon → **Check for userscript updates** |
-| See what changed | The [commit history](https://github.com/opsecfreak/tw-autofarm/commits/main) on GitHub |
-| Stay on your current version | Tampermonkey Dashboard → TW AutoFarm → **Settings** tab → untick **Check for updates** |
+| Update now | Tampermonkey icon → **Check for userscript updates** |
+| See what changed | [[Version History]], or the [commit history](https://github.com/opsecfreak/tw-autofarm/commits/main) |
+| Stay on your version | Tampermonkey Dashboard → TW AutoFarm → **Settings** → untick **Check for updates** |
 
-Updates come from one place only: the `main` branch of this public repository. Every update is a public commit you
-can read before or after it reaches you.
+Updates come only from the `main` branch of this public repository. Each one is a public commit you can read.
 
 ## Uninstall
 
-Tampermonkey Dashboard → TW AutoFarm → the trash-can icon. Reload the game page and the panel is gone.
-
-Your settings stay in the browser's storage for the game site. To remove them too, clear that site's data in your
-browser (Settings → Privacy → Site data, for `the-west.net`). Doing this also clears the game's own saved
-preferences.
+Tampermonkey Dashboard → TW AutoFarm → trash-can icon, then reload the game. Your settings stay in the browser's
+storage for the game site. To remove them as well, clear that site's data (browser settings → Privacy → Site data,
+`the-west.net`). This also clears the game's own saved preferences.

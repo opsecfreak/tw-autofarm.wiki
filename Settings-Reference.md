@@ -4,12 +4,31 @@ Every setting in the **Settings** tab, what it does and its default. Settings ar
 character and world, and are kept when the script updates. **Reset settings** at the bottom of the tab puts all of
 them back to these defaults.
 
-**Contents:** [Main switches](#main-switches) · [Quests](#quests) · [Queue, travel and XP backup](#queue-travel-and-xp-backup) ·
+**Contents:** [Profile](#profile-new-in-215) · [New in 2.0 to 2.1.5](#new-in-20-to-215) · [Main switches](#main-switches) · [Quests](#quests) · [Queue, travel and XP backup](#queue-travel-and-xp-backup) ·
 [Sleep and health](#sleep-and-health) · [Money: bank and market](#money-bank-and-market) ·
 [Skill points and town](#skill-points-and-town) · [Duels](#duels) · [Long runs and safety](#long-runs-and-safety) ·
 [Settings on other tabs](#settings-on-other-tabs)
 
 ---
+
+## Profile (new in 2.1.5)
+
+| Setting | Default | What it does |
+|---|---|---|
+| Profile | auto | **auto**: a new install picks by your level and moves to *level 40 and up* at level 40. **Under level 40**: XP grind when quests wait, saloon NPC duels only (*safe*, at most 25 % of the day's energy), quest items no job gives up to $300 each / $1,000 a day. **Level 40 and up**: crafting materials when quests wait, NPC and player duels and bounties at *balanced* (at most 33 % of the energy), up to $1,000 each / $2,500 a day. Picking one sets only these settings. |
+
+## New in 2.0 to 2.1.5
+
+| Setting | Where | Default | What it does |
+|---|---|---|---|
+| Work on the repeatable quests I have | Settings → Quests | off | Off: repeatable quests wait (finished ones are still turned in). |
+| Also pick up repeatable quests | Settings → Quests | off | Takes repeatable quests from the saloon and the map. |
+| Quests all waiting: crafting materials first | Items tab | on | When no quest can move: materials for the recipes that still raise your profession skill, then the XP grind. |
+| Duels use at most this % of the day's energy | Duels tab | 33 | Player, bounty and saloon NPC duels share of the day's energy (quest fights and the 3 daily-order duels don't count). 0 = no limit. |
+| Never lower a skill the jobs I work most use | Skills tab | on | The shaman (daily shifts and the one-time redistribution) keeps the skills of your 5 most-worked jobs. |
+| One-time reskill (shaman) | Skills tab | limit $0 | Moves your skill points to a build in one go. Shows every point and the price; starts only with a dollar limit you set and a confirm box. Dollars only. |
+| Places your quests ask for | Status tab | — | Pick the minimap spot of a place a quest sends you to ("Go to Ghost town"); Map shows it, Forget undoes it. |
+| Commands | Status tab | — | A command box: `help`, `status`, `quests`, `log 20`, `places`, `place <name> = <spot>`, `skip <words>`, `set <name> <value>`, `reskill [<dollars> / stop]`, `start` / `stop`. Money limits only go down from the box. |
 
 ## Main switches
 
