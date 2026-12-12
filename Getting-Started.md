@@ -4,9 +4,9 @@
 
 1. Log in to The West and enter your world.
 2. Keep the game open in **one tab only**. If you open a second tab, the second one waits and says so in the log.
-3. Click the brown **AutoFarm** button near the top left of the game.
+3. Click the brown **AutoFarm** button near the top left of the game, then press **Start**.
 
-![Click the AutoFarm button to open or close the panel](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/open-button.png)
+![Click the AutoFarm button, then press Start](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/start.png)
 
 | To do this | Do this |
 |---|---|
@@ -39,7 +39,7 @@ there is nothing to type. You need to:
 1. **Join a town.** Ask a founder or councillor for an invite, or found your own.
 2. **Have a bank there.** Banks are a town building. If your town has none, it has to be built first.
 
-Without a home town it can't bank or sleep in a hotel.
+Without a home town it can't bank or sleep in a hotel. More in **[[Using It in Your Town]]**.
 
 ## What it does on its own
 

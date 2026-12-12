@@ -62,6 +62,8 @@ The **Quests** tab lists your open quests, what each still needs, and how the bo
 
 ## Banking and your town
 
+How it works with your town (bank, hotel, treasury share, town building, sharing it with town mates): **[[Using It in Your Town]]**.
+
 ![Settings → Money: bank and market](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/settings-money.png)
 
 Cash you carry can be lost to another player in a duel, so the bot banks it.
@@ -145,6 +147,18 @@ Pick how much risk you accept:
 - **Status:** what it's doing now and plans next; level progress, energy, HP, cash and the queue.
   - **Going away?** tells it how long you'll be gone, so it uses the time for far quests and trips.
   - **Preview next** shows the next step without doing it.
+- **Commands** (Status tab): type `status`, `quests`, `log 20`, `places` or `set duelrisk safe` and press Run; `help`
+  lists them all.
+
+![Status tab → Commands](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/commands.png)
+
+- **Places your quests ask for** (Status tab): places like "Go to Ghost town" the game doesn't locate. Pick the
+  minimap spot once, or walk there once yourself, and it remembers.
+
+![Status tab → Places your quests ask for](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/places.png)
+
+![Advisor tab](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/advisor.png)
+
 - **Advisor:** what's worth your energy right now (XP grind, quest work, duels, construction), compared per energy
   point. It also shows what really happened: XP an hour, XP per energy point per job, and duel results.
 - **Report:** everything since you left: levels, XP, money earned and banked, quests, jobs, items found, crafted and
