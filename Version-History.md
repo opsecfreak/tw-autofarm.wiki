@@ -14,6 +14,16 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## Helper edition 2.1.5.1 (the `helper` branch)
+
+For a main character plus a helper character in the same town. See [[Main and Helper Characters]] first: The West's
+terms allow one account per player per world.
+- Trades tab → **Main and helper**: say which character is which.
+- The helper fills the main's buy orders at the home market by itself, farms what it ordered, and keeps what its own
+  quests need.
+- Optional, off by default: the helper sends its bank money above a floor to the main by bank transfer.
+- Installs from the helper branch update from it.
+
 ## 2.0 to 2.1.5 (current: 2.1.5)
 
 **Quests**

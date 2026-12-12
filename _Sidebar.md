@@ -6,6 +6,7 @@
 - [[Installation]]
 - [[Getting Started]]
 - [[Using It in Your Town]]
+- [[Main and Helper Characters]]
 - [[Features]]
 - [[Getting the Most Out of It]]
 - [[Best Settings]]
