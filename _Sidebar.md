@@ -9,6 +9,7 @@
 - [[Using It in Your Town]]
 - [[Main and Helper Characters]]
 - [[Telegram Commands]]
+- [[Item Manager]]
 - [[Features]]
 - [[Getting the Most Out of It]]
 - [[Best Settings]]

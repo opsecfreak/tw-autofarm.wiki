@@ -52,9 +52,12 @@ Your settings, log and report stay. From then on, updates come from that edition
 
 ## A separate script: TW Item Manager
 
-A **TW Item Manager** is being built. It's a separate script that sorts your items and offloads the ones nothing
-needs. It will run next to any AutoFarm edition, as its own entry in Tampermonkey, and will get its own branch and
-wiki page.
+| Script | What it does | Install | Branch | Guide |
+|---|---|---|---|---|
+| **TW Item Manager** | Sorts your bag into what you still need and what can go, lists spare items at your home-town market for town members, and puts on your best gear | [Item Manager](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/item-manager/tw-item-manager.user.js) | [`item-manager`](https://github.com/opsecfreak/tw-autofarm/tree/item-manager) | [[Item Manager]] |
+
+It isn't an AutoFarm edition. It shows up in Tampermonkey as a **second script**, with a green **Items** button in the
+game, and runs alone or next to any AutoFarm edition. Installing it never replaces AutoFarm.
 
 ## Questions
 
@@ -62,5 +65,6 @@ wiki page.
 |---|---|
 | I play one character. Do I need the other editions? | No. Use the normal edition. |
 | Can the main and the helper use different editions? | Use the same one on both. A helper needs the helper or telegram edition to fill orders, and the telegram edition to take commands. |
+| Do I need the Item Manager? | No. It's optional and works with or without AutoFarm. |
 | Do the editions share settings? | Yes. Settings belong to the character and world in your browser, not to the edition. |
 | Which one gets fixes first? | The normal edition. The helper and telegram branches take its changes soon after. |
