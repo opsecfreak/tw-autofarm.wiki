@@ -2,6 +2,9 @@
 
 Four steps, about two minutes. You need a desktop browser and a The West account.
 
+> **One character?** This page installs the normal edition, which is all you need. Playing a main character with
+> helpers? See [[Which Script Do I Need]] first: the helper and telegram editions have their own install links.
+
 | Step | What you do |
 |---|---|
 | **1** | Add **Tampermonkey** to your browser |

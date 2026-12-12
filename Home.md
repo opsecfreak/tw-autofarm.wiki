@@ -10,10 +10,12 @@ while you're away: quests, levelling, money, banking, sleep, clothes and duels.
 
 | Page | What's in it |
 |---|---|
+| **[[Which Script Do I Need]]** | The three editions (normal, helper, telegram) side by side: which one to install, how to switch |
 | **[[Installation]]** | Four steps with pictures: Tampermonkey, allow user scripts, the script, Start |
 | **[[Getting Started]]** | Open the panel, press Start, and pick what you want: quests, XP, money or duels |
 | **[[Using It in Your Town]]** | What your town needs, what the bot does for it, and a message to share with your town |
 | **[[Main and Helper Characters]]** | The helper edition (a branch) for a main plus a helper character, and the game's one-account rule |
+| **[[Telegram Commands]]** | The telegram edition (a branch): commands and reports between your characters by in-game telegram |
 | **[[Features]]** | Everything it does, tab by tab, with screenshots |
 | **[[Getting the Most Out of It]]** | Tips for faster levels, more money, finished quests and long unattended runs |
 | **[[Best Settings]]** | Ready-made setups: overnight, fastest levelling, money, quests, duels, crafting |

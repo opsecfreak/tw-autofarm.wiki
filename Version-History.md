@@ -14,6 +14,16 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## Telegram edition 2.1.5.2 (the `telegram` branch)
+
+The helper edition plus commands and reports by in-game telegram. See [[Telegram Commands]] first: The West's terms
+allow one account per player per world.
+- Trades tab → **Telegram commands**: the main sends its helpers commands (subject `AF…`, one per line) and shows
+  their answers.
+- A helper runs only what the main's player id wrote, and answers in the same telegram. Commands that change things
+  only when you allow them.
+- New commands: `report`, `work <job> [hours]`, `sell [count] <item> [at <$ each>]`. Optional daily report telegram.
+
 ## Helper edition 2.1.5.1 (the `helper` branch)
 
 For a main character plus a helper character in the same town. See [[Main and Helper Characters]] first: The West's

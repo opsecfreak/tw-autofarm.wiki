@@ -44,6 +44,11 @@ profile, in one tab.
 The full guide, with every setting and log line, is
 **[HELPER.md](https://github.com/opsecfreak/tw-autofarm/blob/helper/HELPER.md)**.
 
+## Commands by telegram
+
+The [[Telegram Commands|telegram edition]] includes everything on this page, plus commands from the main to its
+helpers and their reports by in-game telegram. See [[Which Script Do I Need]].
+
 ## Back to the normal edition
 
 Install from the [normal link](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js). It
