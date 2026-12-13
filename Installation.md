@@ -98,6 +98,15 @@ tab. It has been used alongside The West Essentials, The West Sweets, Magic Bund
 > allow automation, and AutoFarm is not approved by InnoGames. You use it at your own risk. See
 > [[Safety and Open Source]].
 
+## Download a release
+
+Each version of the normal edition (one character) is also a
+[release](https://github.com/opsecfreak/tw-autofarm/releases/latest). It has two files:
+- `tw-autofarm.user.js`: the script.
+- `command-card.html`: every command on one page, with copy buttons.
+
+The install link above is still the easier way: it keeps the script updated.
+
 ## Updates
 
 Tampermonkey checks this repository about once a day and installs a new version by itself. Your settings, log and

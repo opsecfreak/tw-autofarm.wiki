@@ -59,5 +59,6 @@ Everything it does gets a line in the **Log** tab. The **Status** tab shows what
 - **Report** tab: what happened since you left (levels, XP, money, quests, items, duels).
 - **Advisor** tab: what your energy is best spent on now.
 - **Log** tab: every step, with times.
+- **Commands** (Status tab): type `status`, `quests` or `log 10` and press Enter. All of them: **[[Command Card]]**.
 
 Next: **[[Features]]**.

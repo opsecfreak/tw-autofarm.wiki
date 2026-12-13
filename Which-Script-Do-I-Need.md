@@ -6,7 +6,7 @@ any time.
 
 | You play | Install | Branch | Guide |
 |---|---|---|---|
-| **One character** | [Normal edition](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js) | [`main`](https://github.com/opsecfreak/tw-autofarm) | [[Installation]], [[Getting Started]] |
+| **One character** | [Normal edition](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js) ([release](https://github.com/opsecfreak/tw-autofarm/releases/latest)) | [`main`](https://github.com/opsecfreak/tw-autofarm) | [[Installation]], [[Getting Started]], [[Command Card]] |
 | **A main character and a helper** in the same town | [Helper edition](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/helper/tw-autofarm.user.js) on both | [`helper`](https://github.com/opsecfreak/tw-autofarm/tree/helper) | [[Main and Helper Characters]] |
 | **A main character and helpers you command by telegram** | [Telegram edition](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/telegram/tw-autofarm.user.js) on every character | [`telegram`](https://github.com/opsecfreak/tw-autofarm/tree/telegram) | [[Telegram Commands]] |
 

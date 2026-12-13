@@ -33,7 +33,7 @@ the start of the subject and one command per line in the text. Each helper:
 |---|---|
 | `status`, `report`, `quests`, `log 20`, `energy`, `places`, `upgrades`, `skills`, `help` | `start`, `stop`, `work Picking cotton 2h`, `work stop`, `sell 10 Feather at 9`, `set farmmode xp`, `skip <words>`, `place <name> = <spot>`, `reskill` |
 
-The full list, with what each one does, is in
+Every command of the normal edition is on the [[Command Card]]. The telegram commands, with what each one does, are in
 **[TELEGRAM.md](https://github.com/opsecfreak/tw-autofarm/blob/telegram/TELEGRAM.md#commands)**.
 
 ## Good to know

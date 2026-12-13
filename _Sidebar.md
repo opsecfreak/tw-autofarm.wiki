@@ -6,6 +6,7 @@
 - [[Which Script Do I Need]]
 - [[Installation]]
 - [[Getting Started]]
+- [[Command Card]]
 - [[Using It in Your Town]]
 - [[Main and Helper Characters]]
 - [[Telegram Commands]]
@@ -33,6 +34,8 @@
 ---
 
 - [Install the script](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/tw-autofarm.user.js)
+- [Latest release](https://github.com/opsecfreak/tw-autofarm/releases/latest)
+- [Docs in the repo](https://github.com/opsecfreak/tw-autofarm/blob/main/docs/README.md)
 - [Source code](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js)
 - [What changed](https://github.com/opsecfreak/tw-autofarm/commits/main)
 - [Report viewer (HTML reports)](https://github.com/opsecfreak/tw-autofarm/blob/main/docs/report.html)

@@ -16,6 +16,11 @@ To review an update before it runs, switch automatic updates off and update by h
 
 ## 2.3.0: skill points by goals (all three editions)
 
+The normal edition is also the release **[v2.3.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.3.0)** (one character), with the
+script and the command card. The repository's documentation is now split into sections under
+[`docs/`](https://github.com/opsecfreak/tw-autofarm/blob/main/docs/README.md).
+
+
 - **Gear counts half:** in the balanced and jobs builds, a skill counts as your own points plus half of what your gear
   adds. Each new point goes to the skill furthest below its share, so a skill your gear lifts high (riding on a good
   horse) stops soaking up points.
