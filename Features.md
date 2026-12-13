@@ -134,8 +134,17 @@ Pick how much risk you accept:
 - **Spends new points by itself:** each level gives 1 attribute point and 3 skill points.
 - **Builds:**
   - **Balanced** (default): 40% duel skills, 40% the skills of your best XP jobs, 20% health, toughness and reflex;
+  - **Jobs & quests first**: job, quest and crafting skills, health, riding; duels after;
   - **duel**, **XP jobs** or **construction**: pick one yourself.
-- **Opens jobs:** a few points go where they open a job a quest needs.
+- **Points by goals (2.3.0):** in the balanced and jobs builds, each new point goes to the skill furthest below its
+  share of the build.
+  - A skill counts as your own points plus half of what clothes, sets and buffs add. A skill your gear already lifts
+    far over its share (riding on a good horse) gets nothing until the others catch up.
+  - No skill takes more than 60% of a batch.
+  - Attribute points go the same way.
+- **With and without gear:** Skills tab → **Where new points go** lists each skill with your points, what gear adds,
+  its share and how far below it is. The `skills` command says the same in text.
+- **Opens jobs:** a few points go first where they open a job a quest needs.
 - **Shaman plan:** the tab works out which points sit in skills nothing uses and where they'd help. You move them at
   the in-game shaman yourself, and the bot spends the freed points.
 

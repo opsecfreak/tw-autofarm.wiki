@@ -14,6 +14,15 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## 2.3.0: skill points by goals (all three editions)
+
+- **Gear counts half:** in the balanced and jobs builds, a skill counts as your own points plus half of what your gear
+  adds. Each new point goes to the skill furthest below its share, so a skill your gear lifts high (riding on a good
+  horse) stops soaking up points.
+- **Each level spreads:** no skill takes more than 60% of a batch. Attribute points go the same way.
+- **New on the Skills tab:** "Where new points go" (with and without gear), the `skills` command (also by telegram),
+  and a goal line naming what your gear lifts.
+
 ## 2.2.0: item upgrades (all three editions)
 
 - **Keeps copies:** spare-gear selling no longer sells the copies an upgrade needs (3 identical items of one level
