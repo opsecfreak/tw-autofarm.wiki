@@ -14,6 +14,15 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## 2.2.0: item upgrades (all three editions)
+
+- **Keeps copies:** spare-gear selling no longer sells the copies an upgrade needs (3 identical items of one level
+  make one item a level higher, up to 5).
+- **Buys missing copies** at the home-town tailor, gunsmith and general store, within your limits.
+- **Says when 3 are ready:** in the log, on the Items tab, and with the `upgrades` command (also by telegram).
+- **Never presses the upgrade itself:** the game charges dollars or nuggets depending on the item.
+- The editions now share one version number: `2.2.0`, `2.2.0 helper`, `2.2.0 telegram`.
+
 ## Telegram edition 2.1.5.2 (the `telegram` branch)
 
 The helper edition plus commands and reports by in-game telegram. See [[Telegram Commands]] first: The West's terms

@@ -17,10 +17,15 @@ them back to these defaults.
 |---|---|---|
 | Profile | auto | **auto**: a new install picks by your level and moves to *level 40 and up* at level 40. **Under level 40**: XP grind when quests wait, saloon NPC duels only (*safe*, at most 25 % of the day's energy), quest items no job gives up to $300 each / $1,000 a day. **Level 40 and up**: crafting materials when quests wait, NPC and player duels and bounties at *balanced* (at most 33 % of the energy), up to $1,000 each / $2,500 a day. Picking one sets only these settings. |
 
-## New in 2.0 to 2.1.5
+## New in 2.0 to 2.2.0
 
 | Setting | Where | Default | What it does |
 |---|---|---|---|
+| Keep the copies of my gear that an upgrade needs | Items tab → Upgrades | on | Spare-gear selling leaves those copies alone, and the log says when 3 are ready. |
+| Up to level | Items tab → Upgrades | 1 | How far it collects: 1 = 3 copies, 2 = 9, 3 = 27. |
+| For | Items tab → Upgrades | gear I wear or a set of mine uses | Or every upgradeable piece you own. |
+| Buy the missing copies at the home-town shops | Items tab → Upgrades | on | Tailor, gunsmith and general store, hourly, in your home town. |
+| …at most this much per piece / a day | Items tab → Upgrades | $500 / $1,500 | Also counted toward the market's daily limit. |
 | Work on the repeatable quests I have | Settings → Quests | off | Off: repeatable quests wait (finished ones are still turned in). |
 | Also pick up repeatable quests | Settings → Quests | off | Takes repeatable quests from the saloon and the map. |
 | Quests all waiting: crafting materials first | Items tab | on | When no quest can move: materials for the recipes that still raise your profession skill, then the XP grind. |

@@ -89,6 +89,21 @@ banking, the log says why.
 - **Fastest horse for walks.**
 - **Quest clothes:** an item a quest asks you to wear is put on once it's in your bag.
 
+## Item upgrades (2.2.0)
+
+Three identical items of the same level combine into one item a level higher, up to level 5. Level 1 takes 3 copies,
+level 2 takes 9 and level 3 takes 27. You do it in the game: Inventory → **Upgrade Items**, after taking off the
+piece you wear. Items that need a level under 20 can't be upgraded (except the donkey and grey rags). Level 1 adds at
+least +1 to each of the item's skills and attributes; each later level adds 10 % of the base.
+
+- **Keeps copies:** spare-gear selling leaves alone the copies an upgrade needs, for the clothes, weapons and horses
+  you wear or a set of yours uses (or every upgradeable piece).
+- **Buys missing copies:** once an hour in your home town, at the tailor, gunsmith and general store, within your
+  limits.
+- **Says when 3 are ready:** in the log, on the Items tab, and with the `upgrades` command.
+- **The upgrade click is yours.** The game charges dollars or nuggets depending on the item, and the bot never spends
+  nuggets. It records your own upgrade (Copy diagnostics), so a later version can do the ones that cost dollars.
+
 ## Duels
 
 ![Duels tab](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/duels.png)
