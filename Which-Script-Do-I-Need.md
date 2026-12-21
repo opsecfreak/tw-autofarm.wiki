@@ -50,14 +50,16 @@ Your settings, log and report stay. From then on, updates come from that edition
 > Two editions at once would run twice in the same game tab. If the Tampermonkey Dashboard lists **TW AutoFarm**
 > more than once, delete all but one.
 
-## A separate script: TW Item Manager
+## Add-on scripts: TW Market Helper and TW Item Manager
 
 | Script | What it does | Install | Branch | Guide |
 |---|---|---|---|---|
+| **TW Market Helper** | Sells what you don't need in one go (filters, prices, market or shop). Last-second bids up to your cap, buy-now under your limits, prices, outbid telegrams. | [Market Helper](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/addons/tw-market-helper.user.js) | `main` (`addons/`) | [[Market Helper]] |
 | **TW Item Manager** | Sorts your bag into what you still need and what can go, lists spare items at your home-town market for town members, and puts on your best gear | [Item Manager](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/item-manager/tw-item-manager.user.js) | [`item-manager`](https://github.com/opsecfreak/tw-autofarm/tree/item-manager) | [[Item Manager]] |
 
-It isn't an AutoFarm edition. It shows up in Tampermonkey as a **second script**, with a green **Items** button in the
-game, and runs alone or next to any AutoFarm edition. Installing it never replaces AutoFarm.
+They aren't AutoFarm editions. Each one shows up in Tampermonkey as its own script, with its own button in the game:
+the red **Market** button for the Market Helper, the green **Items** button for the Item Manager. Each runs alone or
+next to any AutoFarm edition, and installing one never replaces AutoFarm. See [[Add-on Scripts]] for which to use.
 
 ## Questions
 
@@ -65,6 +67,6 @@ game, and runs alone or next to any AutoFarm edition. Installing it never replac
 |---|---|
 | I play one character. Do I need the other editions? | No. Use the normal edition. |
 | Can the main and the helper use different editions? | Use the same one on both. A helper needs the helper or telegram edition to fill orders, and the telegram edition to take commands. |
-| Do I need the Item Manager? | No. It's optional and works with or without AutoFarm. |
+| Do I need the add-ons? | No. They're optional and work with or without AutoFarm. To sell, the Market Helper. For gear, the Item Manager. |
 | Do the editions share settings? | Yes. Settings belong to the character and world in your browser, not to the edition. |
 | Which one gets fixes first? | The normal edition. The helper and telegram branches take its changes soon after. |

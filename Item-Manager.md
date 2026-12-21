@@ -20,6 +20,11 @@ full guide: [ITEM-MANAGER.md](https://github.com/opsecfreak/tw-autofarm/blob/ite
 
 Install one AutoFarm edition, and the Item Manager if you want it. Installing the Item Manager never replaces AutoFarm.
 
+> **Selling a full bag yourself?** The newer [[Market Helper]] add-on sorts the bag the same way. You pick what goes,
+> with filters, and it sells everything in one go, for everyone or town members. It also handles auctions and buying.
+> The Item Manager still puts on your best gear. If you run both, the Market Helper's Sell tab can turn the Item
+> Manager's automatic listing off. See [[Add-on Scripts]].
+
 > **Your account, your call.** The West's rules may not allow scripts that act for you, and this one isn't approved by
 > InnoGames. You use it at your own risk.
 

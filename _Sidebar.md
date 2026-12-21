@@ -10,13 +10,17 @@
 - [[Using It in Your Town]]
 - [[Main and Helper Characters]]
 - [[Telegram Commands]]
-- [[Item Manager]]
 - [[Features]]
 - [[Getting the Most Out of It]]
 - [[Best Settings]]
 - [[Tweaking Settings]]
 - [[Settings Reference]]
 - [[How It Works]]
+
+**Add-ons**
+- [[Add-on Scripts]]
+- [[Market Helper]]
+- [[Item Manager]]
 
 **Track it**
 - [[Using the Log and Report]]
@@ -39,4 +43,5 @@
 - [Source code](https://github.com/opsecfreak/tw-autofarm/blob/main/tw-autofarm.user.js)
 - [What changed](https://github.com/opsecfreak/tw-autofarm/commits/main)
 - [Report viewer (HTML reports)](https://github.com/opsecfreak/tw-autofarm/blob/main/docs/report.html)
+- [Install the Market Helper](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/addons/tw-market-helper.user.js)
 - [Report a problem](https://github.com/opsecfreak/tw-autofarm/issues)

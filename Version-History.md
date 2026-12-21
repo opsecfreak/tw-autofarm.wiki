@@ -14,6 +14,21 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## Add-on: TW Market Helper 2.1.0
+
+A new add-on script in [`addons/`](https://github.com/opsecfreak/tw-autofarm/blob/main/addons/README.md) on `main`, with
+its own red **Market** button. See [[Market Helper]].
+- **Sell:** sorts your bag the way the Item Manager does: quests, your profession's recipes, best sets, upgrade
+  copies, and AutoFarm's keeps. Filters (clothes, weapons, horses, products, recipes, potions/food/boxes, set pieces),
+  search and sort. Nothing is ticked until you tick it. Prices from what items went for, else the cheapest buy-now,
+  else halfway to the shop price. Everyone or town members, 1 to 7 days, auction from the shop value + $10. It sells
+  everything ticked in one go, in your home town, after you say yes.
+- **Auctions:** your bids show up by themselves. With a cap, it bids again in the last 10 seconds, reading every second
+  then, from your bank account. Practice until you turn on live bidding.
+- **Buy-now, Browse, Prices, News:** buys under your limits within a daily cap; the market with shop prices and walking
+  time; a price list you can share; the game's outbid telegrams read for you.
+- Dollars only. It never uses nuggets, and never picks up from another town.
+
 ## 2.3.0: skill points by goals (all three editions)
 
 The normal edition is also the release **[v2.3.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.3.0)** (one character), with the
