@@ -40,6 +40,7 @@ Every command of the normal edition is on the [[Command Card]]. The telegram com
 
 - Commands that were already in the inbox when you switched telegrams on are not run.
 - Answers are cut at about 2,000 characters.
-- `sell` lists for everyone on the home-town market. Town-only listing isn't possible yet.
+- `sell` lists for everyone on the home-town market, as an auction from the shop value + $10, with your price as
+  the buy-now price, for 5 days (2.4.0). AutoFarm can't list for town members only yet. The [[Market Helper]] add-on can.
 - The telegram requests come from the game's own code but haven't been tried live yet. Problems show up in the log as
   `Telegrams: …`.

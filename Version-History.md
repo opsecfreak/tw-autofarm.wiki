@@ -14,6 +14,29 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## 2.4.0: purchases, market and upgrades (all three editions)
+
+The normal edition is also the release **[v2.4.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.4.0)**
+(one character), with the script and the command card. The helper and telegram editions are `2.4.0 helper` and
+`2.4.0 telegram` on their branches.
+- **Upgrades by itself, for dollars only.** With 3 copies in the bag, it upgrades the piece itself when all of these
+  hold:
+  - the estimate is at most $2,000;
+  - you carry twice the estimate in cash;
+  - the day's limit has room.
+
+  It learns the price from one upgrade you do by hand, and does one upgrade at a time. If nuggets ever go down,
+  automatic upgrades stop for good.
+- **Upgrade copies from the market:** what the shops don't sell, at up to $1,000 a piece, else a buy order at your
+  home market.
+- **Selling:** recipes of other professions and copies of recipes you know, and a second copy of a set piece that
+  can't be upgraded.
+- **Market listings are auctions:** bids start at the shop value + $10, they run 5 days, and they're open to
+  everyone. The telegram edition's `sell` command lists the same way.
+- **"Slept: 0/1" quest steps:** the next sleep runs to the full wake levels.
+
+See [[Features]] and [[Settings Reference]].
+
 ## Add-on: TW Market Helper 2.1.0
 
 A new add-on script in [`addons/`](https://github.com/opsecfreak/tw-autofarm/blob/main/addons/README.md) on `main`, with

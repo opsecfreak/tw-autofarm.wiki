@@ -89,7 +89,7 @@ banking, the log says why.
 - **Fastest horse for walks.**
 - **Quest clothes:** an item a quest asks you to wear is put on once it's in your bag.
 
-## Item upgrades (2.2.0)
+## Item upgrades (2.2.0, by itself since 2.4.0)
 
 Three identical items of the same level combine into one item a level higher, up to level 5. Level 1 takes 3 copies,
 level 2 takes 9 and level 3 takes 27. You do it in the game: Inventory → **Upgrade Items**, after taking off the
@@ -101,8 +101,17 @@ least +1 to each of the item's skills and attributes; each later level adds 10 %
 - **Buys missing copies:** once an hour in your home town, at the tailor, gunsmith and general store, within your
   limits.
 - **Says when 3 are ready:** in the log, on the Items tab, and with the `upgrades` command.
-- **The upgrade click is yours.** The game charges dollars or nuggets depending on the item, and the bot never spends
-  nuggets. It records your own upgrade (Copy diagnostics), so a later version can do the ones that cost dollars.
+- **Buys missing copies on the market (2.4.0):** what the shops don't sell, at up to $1,000 a piece, cheapest first.
+  If none is offered, it puts up a buy order at your home market.
+- **Upgrades by itself, for dollars only (2.4.0).** When 3 copies of one level are in the bag, it upgrades the piece
+  itself when all of these hold:
+  - the estimated price is at most $2,000;
+  - you carry at least twice the estimate in cash, so the game takes dollars;
+  - the day's upgrade limit has room.
+
+  It learns the price from one upgrade you do by hand: until then it says "ready" and waits. It upgrades one piece at
+  a time. A minute after each upgrade it checks your nuggets: if they ever went down, automatic upgrades stop for good,
+  and the log says so in red. A worn copy doesn't count: take it off, or it waits for a third copy in the bag.
 
 ## Duels
 
@@ -160,8 +169,13 @@ Pick how much risk you accept:
   Quest items your recipes make, and the 3 crafts of the daily order, are crafted even with this off.
 - **Keep in stock:** products to keep farming during the XP grind.
 - **Sell what nothing needs:** surplus products go to your home-town store or market. It keeps a few of each, and
-  never sells quest items, recipe materials or your stock list.
-- **Market:** buys quest items within your daily limit, and lists surplus for more than the store pays.
+  never sells quest items, recipe materials or your stock list. It also sells, since 2.4.0:
+  - recipes of other professions, and copies of recipes you know;
+  - a second copy of a set piece that can't be upgraded.
+- **Market:** buys quest items within your daily limit, and lists surplus for more than the store pays. Since 2.4.0
+  every listing is an auction: bids start at the shop value + $10, it runs 5 days (Items tab), and it's open to
+  everyone, with your price as the buy-now price.
+- **To sell a full bag yourself** (filters, prices, town members or everyone), use the [[Market Helper]] add-on.
 - **Craft for profit** (off by default): crafts products worth more than their ingredients.
 
 ## Advisor, report and log
