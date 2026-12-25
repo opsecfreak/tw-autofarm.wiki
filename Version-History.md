@@ -14,6 +14,18 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## 2.5.0: quests that can't move, Health, and the quest log (all three editions)
+
+The normal edition is also the release **[v2.5.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.5.0)**
+(one character). The helper and telegram editions are `2.5.0 helper` and `2.5.0 telegram` on their branches.
+- **Event items are left to you:** an item the market refuses ("This item can't be sold") is no longer looked for,
+  ordered or farmed, and its quest says why.
+- **Skill points:** 30 % to Health; a locked quest job counts double and gets half the rest towards it; less riding;
+  the shaman never lowers Health.
+- **Locked quest jobs** are tried once in your best clothes for them.
+- **Arriving somewhere:** the giver of a minimap spot known by its number is found; a full quest log is said plainly.
+- **Drop** on the Quests tab (it asks first) frees a quest log slot.
+
 ## 2.4.0: purchases, market and upgrades (all three editions)
 
 The normal edition is also the release **[v2.4.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.4.0)**

@@ -25,6 +25,15 @@ The **Quests** tab lists your open quests, what each still needs, and how the bo
   ingredients are farmed.
 - **Quest givers on the map:** the minimap's givers are asked for new quests every 6 hours. A quest you must accept
   in person is walked to: near ones first, far ones once the current area is done.
+- **Arriving somewhere** (your own walk or the bot's): it turns in and accepts what the givers there offer, including
+  minimap spots known only by their number (2.5.0). With a full quest log (30 of 30) the game takes no new quests, and
+  the log says so.
+- **Quests that can't move say why** (an event item, a place nobody knows, an earlier part given somewhere unknown,
+  labor points). Their energy goes to quests that can be finished.
+- **Event items (2.5.0):** when the market refuses a buy order with "This item can't be sold" (holiday items), the
+  item counts as an event item. It is no longer looked for, ordered or farmed, and its quest waits for you.
+- **Drop (2.5.0):** on the Quests tab, next to a quest that can't be finished. It asks first, then cancels the quest
+  in the game, so a slot is free.
 - **"Resolve: X" steps:** the bot walks to the map location that offers quest X and accepts it there.
 - **Finish the area first:** at a quest giver, it does the quest work within 30 minutes of there before moving on.
 - **Work on the way:** on a long walk, useful jobs that lie on the route are done first.
@@ -145,6 +154,9 @@ Pick how much risk you accept:
   - **Balanced** (default): 40% duel skills, 40% the skills of your best XP jobs, 20% health, toughness and reflex;
   - **Jobs & quests first**: job, quest and crafting skills, health, riding; duels after;
   - **duel**, **XP jobs** or **construction**: pick one yourself.
+- **Health and quest jobs (2.5.0):** in the balanced and jobs builds, 30 % of every batch goes to Health. A job a
+  quest needs that you can't do yet counts double, and gets half of the rest towards it when it's too far to open in
+  one go. It's first tried in your best clothes for it. The shaman never lowers Health.
 - **Points by goals (2.3.0):** in the balanced and jobs builds, each new point goes to the skill furthest below its
   share of the build.
   - A skill counts as your own points plus half of what clothes, sets and buffs add. A skill your gear already lifts

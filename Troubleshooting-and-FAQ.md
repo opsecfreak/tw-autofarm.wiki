@@ -8,6 +8,8 @@
 | "Another game tab is running AutoFarm: this tab waits" | Close the other game tab. This tab takes over within a minute. |
 | The panel is off the screen | Zoom the browser out (Ctrl and −) until you see it, drag its title bar back, then zoom in again (Ctrl and 0). |
 | It stopped doing anything | Read the top line of the **Status** tab and the end of the **Log**. Most often it's out of energy and asleep, or waiting for your own tasks to finish. |
+| It doesn't take new quests when it gets somewhere | Your quest log is probably full (30 of 30): the game refuses new quests then, and the log says so. Drop quests that can't be finished: Quests tab → **Drop**. |
+| It builds the town instead of doing quests | Every open quest is waiting on something it can't do; the Quests tab says why for each. Building is the XP it falls back to. Pick unknown places once (Status tab), drop stuck quests, or get the missing items yourself. |
 | It isn't banking | The log says why. The common reasons are in the table below. |
 | "invalid session" in the log | You were logged out, or logged in somewhere else. Log in again in this tab. |
 | A quest step says "Do this one yourself" | That step needs you (a fort battle, for example). The rest of the quest is still worked on. |
