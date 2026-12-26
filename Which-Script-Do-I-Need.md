@@ -35,9 +35,9 @@ The panel's title bar shows the version:
 
 | Title bar | Edition |
 |---|---|
-| `TW AutoFarm 2.5.0` | Normal |
-| `TW AutoFarm 2.5.0 helper` | Helper |
-| `TW AutoFarm 2.5.0 telegram` | Telegram |
+| `TW AutoFarm 2.5.1` | Normal |
+| `TW AutoFarm 2.5.1 helper` | Helper |
+| `TW AutoFarm 2.5.1 telegram` | Telegram |
 
 ## Switching
 

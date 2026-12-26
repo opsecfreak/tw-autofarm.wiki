@@ -53,7 +53,8 @@ The **Quests** tab lists your open quests, what each still needs, and how the bo
 - **Best jobs for you now:** a ranked list with XP and $ per energy point and the walk to each job.
 - **Level up mode** (Level up tab): one button for a long, hands-off run. XP jobs only, the best clothes for each
   job, the fastest horse for walks, and an energy item before sleeping. **Stop** puts your own settings back.
-- **Town construction:** helps build up your town when that is worth your energy.
+- **Town construction:** helps build up your town, as the last thing in the XP grind: only when no XP job can go,
+  at most 2 runs queued (2.5.1).
 
 ![Level up tab](https://raw.githubusercontent.com/opsecfreak/tw-autofarm/main/docs/img/level.png)
 
@@ -92,7 +93,8 @@ banking, the log says why.
 ## Clothes
 
 - **Best clothes per job** (on by default): the game's own item calculator picks the set for each job, put on before
-  the job starts.
+  the job starts. The game checks labor points when a job is queued: a job that only opens in its own clothes goes in
+  right behind the running task, with its clothes on first (2.5.1).
 - **Duel set:** the best duel clothes and weapon for your style (melee or shooter), for duels and while idle or
   asleep.
 - **Fastest horse for walks.**
@@ -167,7 +169,8 @@ Pick how much risk you accept:
   its share and how far below it is. The `skills` command says the same in text.
 - **Opens jobs:** a few points go first where they open a job a quest needs.
 - **Shaman plan:** the tab works out which points sit in skills nothing uses and where they'd help. You move them at
-  the in-game shaman yourself, and the bot spends the freed points.
+  the in-game shaman yourself, and the bot spends the freed points. A shift the bot plans by itself never holds up
+  work (2.5.1).
 
 ## Crafting and the market
 

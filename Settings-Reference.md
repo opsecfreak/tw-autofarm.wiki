@@ -17,7 +17,7 @@ them back to these defaults.
 |---|---|---|
 | Profile | auto | **auto**: a new install picks by your level and moves to *level 40 and up* at level 40. **Under level 40**: XP grind when quests wait, saloon NPC duels only (*safe*, at most 25 % of the day's energy), quest items no job gives up to $300 each / $1,000 a day. **Level 40 and up**: crafting materials when quests wait, NPC and player duels and bounties at *balanced* (at most 33 % of the energy), up to $1,000 each / $2,500 a day. Picking one sets only these settings. |
 
-## New in 2.0 to 2.5.0
+## New in 2.0 to 2.5.1
 
 | Setting | Where | Default | What it does |
 |---|---|---|---|
@@ -32,7 +32,8 @@ them back to these defaults.
 | Sell recipes of other professions and ones I already know (2.4.0) | Items tab → Sell what nothing needs | on | |
 | Market listings: days (2.4.0) | Items tab → Sell what nothing needs | 5 | Every listing is an auction from the shop value + $10, for everyone. |
 | Health share of new skill points (2.5.0) | not in the panel yet | 30 % | Of every batch of new skill points in the balanced and jobs builds, this share goes to Health. |
-| Try locked quest jobs in my best clothes (2.5.0) | not in the panel yet | on | A job a quest needs that looks locked is tried once in your best clothes for it, again after 12 hours. |
+| Try locked quest jobs in my best clothes (2.5.0) | not in the panel yet | on | A job a quest needs that looks locked is tried once in your best clothes for it, again after 12 hours. Your clothes go back on afterwards (2.5.1). |
+| Town construction only when no XP job can go (2.5.1) | Items tab → Town | on | Quest work, crafting materials and XP jobs first; at most 2 construction runs queued. Command: `set buildlast on` / `off`. |
 | Work on the repeatable quests I have | Settings → Quests | off | Off: repeatable quests wait (finished ones are still turned in). |
 | Also pick up repeatable quests | Settings → Quests | off | Takes repeatable quests from the saloon and the map. |
 | Quests all waiting: crafting materials first | Items tab | on | When no quest can move: materials for the recipes that still raise your profession skill, then the XP grind. |

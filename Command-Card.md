@@ -1,6 +1,6 @@
 # Command card
 
-Every command TW AutoFarm 2.5.0 takes. Type them in the command box: AutoFarm panel → **Status** tab → **Commands**,
+Every command TW AutoFarm 2.5.1 takes. Type them in the command box: AutoFarm panel → **Status** tab → **Commands**,
 one command, then Enter. `help` lists them in the game too.
 
 **Page version:** [command-card.html](https://github.com/opsecfreak/tw-autofarm/releases/latest/download/command-card.html)
@@ -42,6 +42,7 @@ from the latest release has every command with copy buttons and a filter. Downlo
 | `repeatable` | on · off: work on and pick up repeatable quests | `set repeatable off` |
 | `crafting` | on · off | `set crafting on` |
 | `craftwhenidle` | on · off: crafting materials first when every quest waits | `set craftwhenidle on` |
+| `buildlast` | on · off: town construction only when no XP job can go, at most 2 runs queued (2.5.1) | `set buildlast on` |
 | `buying` | on · off: buy quest items no job gives | `set buying off` |
 | `buymax` | $ per piece (only lower) | `set buymax 500` |
 | `daymax` | $ a day (only lower) | `set daymax 1500` |

@@ -14,6 +14,20 @@ exact lines.
 To review an update before it runs, switch automatic updates off and update by hand: see
 [Staying on a version](Safety-and-Open-Source#staying-on-a-version-and-reviewing-updates).
 
+## 2.5.1: jobs keep going (all three editions)
+
+The normal edition is also the release **[v2.5.1](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.5.1)**
+(one character). The helper and telegram editions are `2.5.1 helper` and `2.5.1 telegram` on their branches.
+- **Skill shifts the bot plans never hold up work.** It used to let the queue run empty for the shaman (no new tasks
+  for up to 3 hours, its own waiting tasks cleared), even where only you could press the shaman's OK. Now such a
+  shift is an idea in the log, and the bot keeps working. One it can do itself goes only when the queue is empty by
+  itself. A shift you start yourself still empties the queue first.
+- **Jobs that need their own clothes** go in right behind the running task, with their clothes on first. The game
+  checks labor points when a job is queued, so they used to be dropped one after another. The 2.5.0 clothes test
+  now puts your clothes back and reads the job list again.
+- **No quest work:** crafting materials and XP jobs first. Town construction only when no XP job can go, at most 2
+  runs queued (`set buildlast off` for the old way).
+
 ## 2.5.0: quests that can't move, Health, and the quest log (all three editions)
 
 The normal edition is also the release **[v2.5.0](https://github.com/opsecfreak/tw-autofarm/releases/tag/v2.5.0)**
